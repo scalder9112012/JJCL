@@ -7,13 +7,5 @@
     "verification": "https://youtu.be/IV-3ZGBcahw?si=QmOqOJwymy28QJAJ",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": [
-         {    
-            "user": "Scalder",
-            "link": "https://youtu.be/UUnzoqGcUU8",
-            "percent": 100,
-            "hz": 60 
-            
-        },
-    ]
+    "records": []
 }
