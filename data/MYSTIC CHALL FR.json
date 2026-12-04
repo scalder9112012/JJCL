@@ -1,18 +1,11 @@
 {
-    "id": 147899825,
-    "name": "20 7 5",
-    "author": "Scalder",
+    "id": 153429385,
+    "name": "MYSTIC CHALL FR",
+    "author": "Labzilla",
     "creators": [] ,
-    "verifier": "Scalder",
-    "verification": "https://www.youtube.com/watch?v=eH0Rett9TYo",
+    "verifier": "Labzilla",
+    "verification": "https://www.youtube.com/watch?v=t_JHlACec1k",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": [
-        {    
-            "user": "jjisntbxck",
-            "link": "https://www.youtube.com/watch?v=k2eAPLSNqbw",
-            "percent": 100,
-            "hz": 120 
-        }  
-    ]
-}
+    "records": []
+        }
