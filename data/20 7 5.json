@@ -20,6 +20,12 @@
             "link": "https://www.youtube.com/watch?v=q_TKCyw8Otg",
             "percent": 100,
             "hz": 60 
-        }         
+        },
+        {
+            "user": "Reversplox",
+            "link": "https://youtu.be/abtstgSjRfY?si=M_QkVeHPi1nhk_rX",
+            "percent": 100,
+            "hz": 240 
+        } 
     ]
 }
