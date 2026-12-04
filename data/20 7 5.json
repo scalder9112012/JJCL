@@ -13,6 +13,13 @@
             "link": "https://www.youtube.com/watch?v=k2eAPLSNqbw",
             "percent": 100,
             "hz": 120 
-        }  
+            
+        },
+        {
+            "user": "Nenia",
+            "link": "https://www.youtube.com/watch?v=q_TKCyw8Otg",
+            "percent": 100,
+            "hz": 60 
+        }         
     ]
 }
