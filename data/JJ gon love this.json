@@ -8,10 +8,10 @@
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
-        {
-
-
-            
-        },
+        {"user": "Scalder",
+         "link": "https://youtube.com/shorts/ALgQYOf5Vd4?feature=share",
+         "percent": 100,
+          "hz": 60
+        }
     ]
    }
