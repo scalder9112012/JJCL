@@ -1,18 +1,12 @@
 {
-    "id": 147899825,
-    "name": "20 7 5",
-    "author": "Scalder",
+    "id": 149844859,
+    "name": "Closed Window",
+    "author": "falm7002",
     "creators": [] ,
-    "verifier": "Scalder",
-    "verification": "https://www.youtube.com/watch?v=eH0Rett9TYo",
+    "verifier": "falm7002",
+    "verification": "https://www.youtube.com/watch?v=_A3tsoZxp5U",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": [
-        {    
-            "user": "jjisntbxck",
-            "link": "https://www.youtube.com/watch?v=k2eAPLSNqbw",
-            "percent": 100,
-            "hz": 120 
-        }  
-    ]
+    "records": []
+    
 }
