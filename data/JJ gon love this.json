@@ -12,6 +12,11 @@
          "link": "https://youtube.com/shorts/ALgQYOf5Vd4?feature=share",
          "percent": 100,
           "hz": 60
+        },
+        {"user": "Labzilla",
+         "link": "https://youtu.be/k8uRVspVzMk",
+         "percent": 100,
+          "hz": 144
         }
     ]
    }
